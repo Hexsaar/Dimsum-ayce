@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR SmartOrder - AYCE Dimsum Restaurant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-left">
+            <div class="logo-container">
+                <div class="logo">
+                    <span>QR</span>
+                </div>
+                <div class="brand">
+                    <div class="brand-name">QR SmartOrder</div>
+                    <div class="restaurant-name">AYCE Dimsum Restaurant</div>
+                </div>
+            </div>
+        </div>
+        <div class="nav-right">
+            <div class="search-bar">
+                <span class="material-icons">search</span>
+                <input type="text" placeholder="mau makan apa...">
+            </div>
+            <div class="table-indicator">
+                <span class="material-icons">table_restaurant</span>
+                <span>Meja 12</span>
+            </div>
+            <div class="cart-icon">
+                <span class="material-icons">shopping_cart</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Category Menu -->
+    <div class="category-menu">
+        <button class="category-btn active" data-category="semua">Semua</button>
+        <button class="category-btn" data-category="dimsum">Dimsum</button>
+        <button class="category-btn" data-category="goreng">Goreng</button>
+        <button class="category-btn" data-category="minuman">Minuman</button>
+        <button class="category-btn" data-category="dessert">Dessert</button>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="menu-header">
+            <h2>Semua Menu</h2>
+            <span class="menu-count">10 menu tersedia</span>
+        </div>
+
+        <!-- Menu Grid -->
+        <div class="menu-grid">
+            <!-- Menu Item 1 -->
+            <div class="menu-card">
+                <img src="https://via.placeholder.com/150x150/FFE5E5/D04040?text=Siomai" alt="Siomai Udang" class="menu-image">
+                <div class="menu-info">
+                    <div class="menu-price">Rp 20.000</div>
+                    <div class="menu-name">Siomai Udang</div>
+                    <div class="menu-availability">Tersedia : 20</div>
+                    <button class="order-btn">
+                        <span class="material-icons">add</span>
+                        Pesan
+                    </button>
+                </div>
+            </div>
+
+            <!-- Menu Item 2 -->
+            <div class="menu-card">
+                <img src="https://via.placeholder.com/150x150/FFE5E5/D04040?text=Siomai" alt="Siomai Ayam" class="menu-image">
+                <div class="menu-info">
+                    <div class="menu-price">Rp 20.000</div>
+                    <div class="menu-name">Siomai Ayam</div>
+                    <div class="menu-availability">Tersedia : 20</div>
+                    <button class="order-btn">
+                        <span class="material-icons">add</span>
+                        Pesan
+                    </button>
+                </div>
+            </div>
+
+            <!-- Menu Item 3 -->
+            <div class="menu-card">
+                <img src="https://via.placeholder.com/150x150/FFE5E5/D04040?text=Siomai" alt="Siomai Kepiting" class="menu-image">
+                <div class="menu-info">
+                    <div class="menu-price">Rp 20.000</div>
+                    <div class="menu-name">Siomai Kepiting</div>
+                    <div class="menu-availability">Tersedia : 20</div>
+                    <button class="order-btn">
+                        <span class="material-icons">add</span>
+                        Pesan
+                    </button>
+                </div>
+            </div>
+
+            <!-- Menu Item 4 -->
+            <div class="menu-card">
+                <img src="https://via.placeholder.com/150x150/FFE5E5/D04040?text=Hakau" alt="Hakau (Har Gou)" class="menu-image">
+                <div class="menu-info">
+                    <div class="menu-price">Rp 20.000</div>
+                    <div class="menu-name">Hakau (Har Gou)</div>
+                    <div class="menu-availability">Tersedia : 20</div>
+                    <button class="order-btn">
+                        <span class="material-icons">add</span>
+                        Pesan
+                    </button>
+                </div>
+            </div>
+
+            <!-- Menu Item 5 -->
+            <div class="menu-card">
+                <img src="https://via.placeholder.com/150x150/FFE5E5/D04040?text=XLB" alt="Xiao Long Bao" class="menu-image">
+                <div class="menu-info">
+                    <div class="menu-price">Rp 20.000</div>
+                    <div class="menu-name">Xiao Long Bao</div>
+                    <div class="menu-availability">Tersedia : 20</div>
+                    <button class="order-btn">
+                        <span class="material-icons">add</span>
+                        Pesan
+                    </button>
+                </div>
+            </div>
+
+            <!-- Menu Item 6 -->
+            <div class="menu-card">
+                <img src="https://via.placeholder.com/150x150/FFE5E5/D04040?text=Dumpling" alt="Dumpling Ayam" class="menu-image">
+                <div class="menu-info">
+                    <div class="menu-price">Rp 20.000</div>
+                    <div class="menu-name">Dumpling Ayam</div>
+                    <div class="menu-availability">Tersedia : 20</div>
+                    <button class="order-btn">
+                        <span class="material-icons">add</span>
+                        Pesan
+                    </button>
+                </div>
+            </div>
+
+            <!-- Menu Item 7 -->
+            <div class="menu-card">
+                <img src="https://via.placeholder.com/150x150/FFE5E5/D04040?text=Cakwe" alt="Cakwe" class="menu-image">
+                <div class="menu-info">
+                    <div class="menu-price">Rp 15.000</div>
+                    <div class="menu-name">Cakwe</div>
+                    <div class="menu-availability">Tersedia : 20</div>
+                    <button class="order-btn">
+                        <span class="material-icons">add</span>
+                        Pesan
+                    </button>
+                </div>
+            </div>
+
+            <!-- Menu Item 8 -->
+            <div class="menu-card">
+                <img src="https://via.placeholder.com/150x150/FFE5E5/D04040?text=Es+Teh" alt="Es Teh Manis" class="menu-image">
+                <div class="menu-info">
+                    <div class="menu-price">Rp 8.000</div>
+                    <div class="menu-name">Es Teh Manis</div>
+                    <div class="menu-availability">Tersedia : 20</div>
+                    <button class="order-btn">
+                        <span class="material-icons">add</span>
+                        Pesan
+                    </button>
+                </div>
+            </div>
+
+            <!-- Menu Item 9 -->
+            <div class="menu-card">
+                <img src="https://via.placeholder.com/150x150/FFE5E5/D04040?text=Jeruk" alt="Es Jeruk" class="menu-image">
+                <div class="menu-info">
+                    <div class="menu-price">Rp 10.000</div>
+                    <div class="menu-name">Es Jeruk</div>
+                    <div class="menu-availability">Tersedia : 20</div>
+                    <button class="order-btn">
+                        <span class="material-icons">add</span>
+                        Pesan
+                    </button>
+                </div>
+            </div>
+
+            <!-- Menu Item 10 -->
+            <div class="menu-card">
+                <img src="https://via.placeholder.com/150x150/FFE5E5/D04040?text=Puding" alt="Puding" class="menu-image">
+                <div class="menu-info">
+                    <div class="menu-price">Rp 12.000</div>
+                    <div class="menu-name">Puding</div>
+                    <div class="menu-availability">Tersedia : 20</div>
+                    <button class="order-btn">
+                        <span class="material-icons">add</span>
+                        Pesan
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
